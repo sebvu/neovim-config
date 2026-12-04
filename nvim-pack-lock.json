@@ -1,28 +1,23 @@
 {
   "plugins": {
     "alpha-nvim": {
-      "rev": "4ba26e41990c11620c96c0e1cff20eab65efde4a",
+      "rev": "ca9234193c87a12e2482649d3f08f2447f76ef08",
       "src": "https://github.com/goolord/alpha-nvim"
     },
     "backend-kitty": {
-      "rev": "70665a2228d52c255f3d116a146932f326df3914",
+      "rev": "9982392a89f0e5416a5776a6f33a8581ba5b9e69",
       "src": "https://github.com/smart-splits-nvim/backend-kitty"
     },
     "backend-tmux": {
       "rev": "9e9e6aa9b3eb7a8d3896a993611622ac97abff52",
       "src": "https://github.com/smart-splits-nvim/backend-tmux"
     },
-    "codecompanion.nvim": {
-      "rev": "6794c8bcbe9e8614588749cafb5de29d7fa57c3b",
-      "src": "https://github.com/olimorris/codecompanion.nvim",
-      "version": "19.0.0 - 20.0.0"
-    },
     "codesnap.nvim": {
       "rev": "fccc5c7a2a10ad04da83d0263d50dde7f6da2430",
       "src": "https://github.com/mistricky/codesnap.nvim"
     },
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "cord.nvim": {
@@ -46,7 +41,7 @@
       "src": "https://github.com/HakonHarnes/img-clip.nvim"
     },
     "indent-blankline.nvim": {
-      "rev": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
+      "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
     },
     "kanagawa.nvim": {
@@ -54,7 +49,7 @@
       "src": "https://github.com/rebelot/kanagawa.nvim"
     },
     "kulala.nvim": {
-      "rev": "b2c4fc8bb54c5c57aa18933b4c08f8d040f69e0b",
+      "rev": "6962e6fb1a82c57176bea7a7ec19d7f71e710767",
       "src": "https://github.com/mistweaverco/kulala.nvim"
     },
     "mason.nvim": {
@@ -62,7 +57,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "f9ac12d7cbd2563cfc2cce9a8152fc8df2ad0d6f",
+      "rev": "e20f228837f8c18e5df54305f801d85f18142b73",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "nvim-colorizer.lua": {
@@ -70,15 +65,15 @@
       "src": "https://github.com/NvChad/nvim-colorizer.lua"
     },
     "nvim-lint": {
-      "rev": "52107ce2076a27a285af781248e2c59bad817cd0",
+      "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "443d92c6bea761ab54cdde46fb197a2b4d614bdd",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "19bdfc04f40ed2ccb3340591d125f759b0406875",
+      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-ufo": {
@@ -86,13 +81,17 @@
       "src": "https://github.com/kevinhwang91/nvim-ufo"
     },
     "nvim-web-devicons": {
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oklch-color-picker.nvim": {
       "rev": "671aa293f4df65b300c194999efc9949d0baa721",
       "src": "https://github.com/eero-lehtinen/oklch-color-picker.nvim",
       "version": ">=0.0.0"
+    },
+    "opencode.nvim": {
+      "rev": "4851ae503585dc5142ad66a98e8952a74e1f7b3a",
+      "src": "https://github.com/nickjvandyke/opencode.nvim"
     },
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
@@ -103,11 +102,11 @@
       "src": "https://github.com/kevinhwang91/promise-async"
     },
     "render-markdown.nvim": {
-      "rev": "9c235bedc4f96145e63fcad5b78cd78bce8822c4",
+      "rev": "d0eec75532054052517b493f70d9e804fb40a35c",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "smart-splits.nvim": {
-      "rev": "72d073c5a10f6aec93e7cb7f5dc450f9559ed376",
+      "rev": "65dc5bf60b3154c36689778db7678e8c8f954098",
       "src": "https://github.com/smart-splits-nvim/smart-splits.nvim"
     },
     "todo-comments.nvim": {

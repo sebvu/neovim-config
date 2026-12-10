@@ -8,7 +8,7 @@ vim.pack.add({
 
 require("smart-splits").setup({
 	mux = {
-		backend = { "smart-splits-backend-tmux" }, -- i only really use this for tmux lol
+		backend = { "smart-splits-backend-tmux", "smart-splits-backend-kitty" }, -- i only really use this for tmux lol
 	},
 })
 

@@ -101,6 +101,10 @@
       "rev": "31c946cdc6895339ae523b9136a5017b0f7339aa",
       "src": "https://github.com/salkin-mada/openscad.nvim"
     },
+    "pi.nvim": {
+      "rev": "0ef8a23f4705cb62c299a27b79942ca2c7fba59f",
+      "src": "https://github.com/pablopunk/pi.nvim"
+    },
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"

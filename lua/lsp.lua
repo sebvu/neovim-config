@@ -48,4 +48,5 @@ vim.lsp.enable({
 	"bashls",
 	"html",
 	"jsonls",
+	"openscad_lsp",
 })

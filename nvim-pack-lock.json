@@ -1,11 +1,15 @@
 {
   "plugins": {
+    "LuaSnip": {
+      "rev": "8f449f085441b134cc7c14f7b4cb55b881f6871a",
+      "src": "https://github.com/L3MON4D3/LuaSnip"
+    },
     "alpha-nvim": {
-      "rev": "ca9234193c87a12e2482649d3f08f2447f76ef08",
+      "rev": "764cb9e230ac64c22074085a89dfc2b59ef42ea0",
       "src": "https://github.com/goolord/alpha-nvim"
     },
     "backend-kitty": {
-      "rev": "9982392a89f0e5416a5776a6f33a8581ba5b9e69",
+      "rev": "a17ad9730a5e63f05f698d0cd797a73ba0f41bb8",
       "src": "https://github.com/smart-splits-nvim/backend-kitty"
     },
     "backend-tmux": {
@@ -17,7 +21,7 @@
       "src": "https://github.com/mistricky/codesnap.nvim"
     },
     "conform.nvim": {
-      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "cord.nvim": {
@@ -27,6 +31,10 @@
     "friendly-snippets": {
       "rev": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
       "src": "https://github.com/rafamadriz/friendly-snippets"
+    },
+    "fzf-lua": {
+      "rev": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
+      "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "icon-picker.nvim": {
       "rev": "3ee9a0ea9feeef08ae35e40c8be6a2fa2c20f2d3",
@@ -49,7 +57,7 @@
       "src": "https://github.com/rebelot/kanagawa.nvim"
     },
     "kulala.nvim": {
-      "rev": "6962e6fb1a82c57176bea7a7ec19d7f71e710767",
+      "rev": "fcab11325a95a9a5cb1921454dcb225a6170326e",
       "src": "https://github.com/mistweaverco/kulala.nvim"
     },
     "mason.nvim": {
@@ -57,7 +65,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "e20f228837f8c18e5df54305f801d85f18142b73",
+      "rev": "5de9ae29a88d8ef668b70752aefa31af37dbc281",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "nvim-colorizer.lua": {
@@ -65,15 +73,15 @@
       "src": "https://github.com/NvChad/nvim-colorizer.lua"
     },
     "nvim-lint": {
-      "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
+      "rev": "232133d6aac0863e839abd81260c37da4c03f051",
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
+      "rev": "e9e80b9682822afeadcc25d4aa44b574bddcf975",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-ufo": {
@@ -81,21 +89,17 @@
       "src": "https://github.com/kevinhwang91/nvim-ufo"
     },
     "nvim-web-devicons": {
-      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
+      "rev": "75fe5a7f3097cc31acefe72d8da20edafd6e4ce5",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oklch-color-picker.nvim": {
-      "rev": "671aa293f4df65b300c194999efc9949d0baa721",
+      "rev": "182c0cb693de814bb394c5040f616897b8ecd91c",
       "src": "https://github.com/eero-lehtinen/oklch-color-picker.nvim",
       "version": ">=0.0.0"
     },
-    "opencode.nvim": {
-      "rev": "4851ae503585dc5142ad66a98e8952a74e1f7b3a",
-      "src": "https://github.com/nickjvandyke/opencode.nvim"
-    },
-    "pi.nvim": {
-      "rev": "0ef8a23f4705cb62c299a27b79942ca2c7fba59f",
-      "src": "https://github.com/pablopunk/pi.nvim"
+    "openscad.nvim": {
+      "rev": "31c946cdc6895339ae523b9136a5017b0f7339aa",
+      "src": "https://github.com/salkin-mada/openscad.nvim"
     },
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
@@ -110,7 +114,7 @@
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "smart-splits.nvim": {
-      "rev": "65dc5bf60b3154c36689778db7678e8c8f954098",
+      "rev": "6bca1b7ce2760d43e1cb0dc1d546184b4b67d373",
       "src": "https://github.com/smart-splits-nvim/smart-splits.nvim"
     },
     "todo-comments.nvim": {

@@ -40,7 +40,7 @@ vim.api.nvim_create_autocmd("FileType", {
 			"n",
 			"<leader>x",
 			"<Cmd>OpenscadExecFile<CR>",
-			{ buffer = args.buf, desc = "openscad: fuzzy search help" }
+			{ buffer = args.buf, desc = "openscad: execute current file" }
 		)
 	end,
 })

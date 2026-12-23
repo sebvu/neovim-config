@@ -1,15 +1,11 @@
 {
   "plugins": {
-    "LuaSnip": {
-      "rev": "8f449f085441b134cc7c14f7b4cb55b881f6871a",
-      "src": "https://github.com/L3MON4D3/LuaSnip"
-    },
     "alpha-nvim": {
       "rev": "764cb9e230ac64c22074085a89dfc2b59ef42ea0",
       "src": "https://github.com/goolord/alpha-nvim"
     },
     "backend-kitty": {
-      "rev": "a17ad9730a5e63f05f698d0cd797a73ba0f41bb8",
+      "rev": "2190fa9e268dfce2bc194859b4d4890adf1e7ae3",
       "src": "https://github.com/smart-splits-nvim/backend-kitty"
     },
     "backend-tmux": {
@@ -40,10 +36,6 @@
       "rev": "3ee9a0ea9feeef08ae35e40c8be6a2fa2c20f2d3",
       "src": "https://github.com/ziontee113/icon-picker.nvim"
     },
-    "image.nvim": {
-      "rev": "365e2ace0f619164ae6fd2f6f1d2807775dd6849",
-      "src": "https://github.com/3rd/image.nvim"
-    },
     "img-clip.nvim": {
       "rev": "99848daf801789dbebe2192b475eb887d375002c",
       "src": "https://github.com/HakonHarnes/img-clip.nvim"
@@ -57,7 +49,7 @@
       "src": "https://github.com/rebelot/kanagawa.nvim"
     },
     "kulala.nvim": {
-      "rev": "fcab11325a95a9a5cb1921454dcb225a6170326e",
+      "rev": "0ed96c85dd6f43ded4735eaaa8f6fd1239bca8c0",
       "src": "https://github.com/mistweaverco/kulala.nvim"
     },
     "mason.nvim": {
@@ -65,7 +57,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "5de9ae29a88d8ef668b70752aefa31af37dbc281",
+      "rev": "0ba9b9911720938f22d7c0bbdd6fd116888f6ddd",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "nvim-colorizer.lua": {
@@ -77,11 +69,11 @@
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "e9e80b9682822afeadcc25d4aa44b574bddcf975",
+      "rev": "69e09c3172550c5c345ebdde6e57e9967733c0d9",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
+      "rev": "0ea9b65612c28ea189430686c57c37df9b0b9551",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-ufo": {
@@ -89,7 +81,7 @@
       "src": "https://github.com/kevinhwang91/nvim-ufo"
     },
     "nvim-web-devicons": {
-      "rev": "75fe5a7f3097cc31acefe72d8da20edafd6e4ce5",
+      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oklch-color-picker.nvim": {
@@ -102,7 +94,7 @@
       "src": "https://github.com/salkin-mada/openscad.nvim"
     },
     "pi.nvim": {
-      "rev": "0ef8a23f4705cb62c299a27b79942ca2c7fba59f",
+      "rev": "8b2d174cd6fa1618629e05d9017ce81403b855e5",
       "src": "https://github.com/pablopunk/pi.nvim"
     },
     "plenary.nvim": {
@@ -118,7 +110,7 @@
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "smart-splits.nvim": {
-      "rev": "6bca1b7ce2760d43e1cb0dc1d546184b4b67d373",
+      "rev": "3dac2b045fa6c7decd9ce0403df58eeb99397be0",
       "src": "https://github.com/smart-splits-nvim/smart-splits.nvim"
     },
     "todo-comments.nvim": {

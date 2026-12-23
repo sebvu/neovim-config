@@ -23,7 +23,24 @@ vim.api.nvim_create_autocmd("FileType", {
 	pattern = "openscad",
 	desc = "openscad: buffer-local help keymap",
 	callback = function(args)
-		vim.keymap.set("n", "<A-h>", "<Cmd>OpenscadHelp<CR>",
-			{ buffer = args.buf, desc = "openscad: fuzzy search help" })
+		vim.keymap.set(
+			"n",
+			"<A-h>",
+			"<Cmd>OpenscadHelp<CR>",
+			{ buffer = args.buf, desc = "openscad: fuzzy search help" }
+		)
+	end,
+})
+
+vim.api.nvim_create_autocmd("FileType", {
+	pattern = "openscad",
+	desc = "execute .scad files",
+	callback = function(args)
+		vim.keymap.set(
+			"n",
+			"<leader>x",
+			"<Cmd>OpenscadExecFile<CR>",
+			{ buffer = args.buf, desc = "openscad: fuzzy search help" }
+		)
 	end,
 })
